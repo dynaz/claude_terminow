@@ -36,3 +36,7 @@ bash tests/mock-test.sh
 Offline host-side tests, not a real Android acceptance test. Before app integration, validate ARM64 install, verify, interactive launch, authentication, workspace access, repeat install and resume on a physical device. No release build or Play upload is part of this repository.
 
 Upstream compatibility report: https://github.com/anthropics/claude-code/issues/50270
+
+## Physical-device evidence — 2026-12-10
+
+Owner confirmed manual installation of `@anthropic-ai/claude-code@2.1.112` with npm under `$HOME/.local` on Android 17 ARM64, `DISABLE_AUTOUPDATER=1`, successful `claude --version` and interactive welcome with existing sign-in. This confirms the manual native route, not the isolated wrapper or a model request. TermiNow integration is tracked in dynaz/terminow PR #171. Legacy security limitations remain.
